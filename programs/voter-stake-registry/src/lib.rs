@@ -133,6 +133,10 @@ pub mod voter_stake_registry {
         instructions::set_time_offset(ctx, time_offset)
     }
 
+    pub fn transfer_from_vault(ctx: Context<TransferFromVault>, amount: u64) -> Result<()> {
+        instructions::transfer_from_vault(ctx, amount)
+    }
+
     pub fn update_deposit_config(ctx: Context<UpdateDepositConfig>, deposit_config: DepositConfig) -> Result<()> {
         instructions::update_deposit_config(ctx, deposit_config)
     }
